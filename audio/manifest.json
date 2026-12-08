@@ -1,0 +1,50 @@
+{
+  "version": 1796734182,
+  "clips": [
+    "bay-spring",
+    "bay-lighthouse",
+    "bay-sail",
+    "campus-lychee",
+    "campus-holo",
+    "campus-youth",
+    "street-cafe",
+    "street-volunteer",
+    "street-phoenix",
+    "future-rail",
+    "future-wind",
+    "future-garden"
+  ],
+  "tourClips": [
+    "tour-0",
+    "tour-1",
+    "tour-2",
+    "tour-3",
+    "tour-4",
+    "tour-5"
+  ],
+  "hubClips": [
+    "hub-seoul",
+    "hub-tokyo",
+    "hub-singapore",
+    "hub-sydney",
+    "hub-auckland",
+    "hub-vancouver",
+    "hub-san-francisco",
+    "hub-mexico-city",
+    "hub-lima",
+    "hub-santiago"
+  ],
+  "orderClips": [
+    "order-lemon-tea",
+    "order-cheung-fun",
+    "order-lychee-brew",
+    "order-red-bean"
+  ],
+  "bgm": false,
+  "islandBgm": {
+    "bay": "bgm_bay.mp3",
+    "campus": "bgm_campus.mp3",
+    "street": "bgm_street.mp3",
+    "future": "bgm_future.mp3"
+  }
+}
